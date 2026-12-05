@@ -1,0 +1,81 @@
+{
+  "format": 1,
+  "name": "Valenced Gradients",
+  "description": "Gradient theme packs for Valenced.",
+  "plugins": {
+    "dev.vez.color-deck": {
+      "name": "Color Deck",
+      "description": "Original Deepwater trio plus 14 muted still gradients.",
+      "author": "vez",
+      "channels": {
+        "latest": "1.2.0"
+      },
+      "versions": {
+        "1.2.0": {
+          "url": "https://raw.githubusercontent.com/micdihishard/valenced-gradients/main/plugins/color-deck.zip",
+          "sha256": "0c0f994d775bfa12a637504be6cd0759f42160de170210dd394c861a0d9e83a3",
+          "size": 2725656,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {},
+            "valenced.settings.themes": {}
+          }
+        }
+      }
+    },
+    "dev.vez.deepwater": {
+      "name": "Deepwater",
+      "description": "17 animated palettes with underwater currents, ribbons and ripples.",
+      "author": "vez",
+      "channels": {
+        "latest": "1.1.0"
+      },
+      "versions": {
+        "1.1.0": {
+          "url": "https://raw.githubusercontent.com/micdihishard/valenced-gradients/main/plugins/deepwater.zip",
+          "sha256": "0857dd44fe396c2a8ff95659f73888bbb37630bd1aa9de8523ae9e1c3a2d1b9e",
+          "size": 13956480,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {}
+          }
+        }
+      }
+    },
+    "dev.vez.gradients": {
+      "name": "Valenced Gradients",
+      "description": "Deepwater and Color Deck together in one theme picker.",
+      "author": "vez",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://raw.githubusercontent.com/micdihishard/valenced-gradients/main/plugins/valenced-gradients.zip",
+          "sha256": "0ead671a9599b4a3c03670d8bbd725f5448077f7d86b79b56a9628c0957efbde",
+          "size": 16681658,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {},
+            "valenced.settings.themes": {}
+          }
+        }
+      }
+    }
+  }
+}
