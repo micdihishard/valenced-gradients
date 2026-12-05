@@ -1,0 +1,1 @@
+{"format":1,"id":"dev.vez.deepwater","name":"Deepwater","description":"17 animated palettes with underwater currents, ribbons and ripples.","author":"vez","version":"1.1.0","dependencies":{"valenced.api":{"version":">=1 <2"},"discord":{"version":"*"},"valenced.api.themes":{}},"dist":{"script":"index.js"}}
